@@ -1,0 +1,50 @@
+_format_version: "1.1"
+
+services:
+  # ── Auth (GoTrue) ──
+  - name: auth-v1-open
+    url: http://auth:9999/
+    routes:
+      - name: auth-v1-open
+        strip_path: true
+        paths:
+          - /auth/v1/
+    plugins:
+      - name: cors
+      - name: key-auth
+        config:
+          hide_credentials: false
+          key_names:
+            - apikey
+      - name: acl
+        config:
+          hide_groups_header: true
+          allow:
+            - admin
+            - anon
+
+  - name: auth-v1-open-no-key
+    url: http://auth:9999/
+    routes:
+      - name: auth-v1-open-no-key
+        strip_path: true
+        paths:
+          - /auth/v1/callback
+          - /auth/v1/authorize
+    plugins:
+      - name: cors
+
+  # ── REST (PostgREST not included, but route placeholder) ──
+
+consumers:
+  - username: anon
+    keyauth_credentials:
+      - key: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzc0NjU5OTQyLCJleHAiOjIwOTAwMTk5NDJ9.qFSxEGSzS9LpWLCNUGJbgEYF8jJ7dsku6wvUlCyxrk8
+    acls:
+      - group: anon
+
+  - username: service_role
+    keyauth_credentials:
+      - key: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoic2VydmljZV9yb2xlIiwiaXNzIjoic3VwYWJhc2UiLCJpYXQiOjE3NzQ2NTk5NDIsImV4cCI6MjA5MDAxOTk0Mn0.te_QJjQDjdV9-PnIg1_nbOpXnOUykt2wukNs-UVLAvU
+    acls:
+      - group: admin

@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Suggestions - Keyword Architect</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#89ceff",
+              "primary-fixed": "#dae2fd",
+              "surface-container-low": "#f2f4f6",
+              "on-background": "#191c1e",
+              "inverse-on-surface": "#eff1f3",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "on-error-container": "#93000a",
+              "surface-dim": "#d8dadc",
+              "surface-container": "#eceef0",
+              "tertiary-container": "#001e2f",
+              "outline-variant": "#c6c6cd",
+              "on-secondary-fixed": "#0d1c2f",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-highest": "#e0e3e5",
+              "surface-container-high": "#e6e8ea",
+              "inverse-surface": "#2d3133",
+              "secondary": "#515f74",
+              "surface": "#f7f9fb",
+              "on-secondary-container": "#57657b",
+              "secondary-container": "#d5e3fd",
+              "primary-fixed-dim": "#bec6e0",
+              "on-secondary-fixed-variant": "#3a485c",
+              "outline": "#76777d",
+              "error-container": "#ffdad6",
+              "surface-variant": "#e0e3e5",
+              "background": "#f7f9fb",
+              "surface-bright": "#f7f9fb",
+              "on-error": "#ffffff",
+              "on-tertiary-fixed-variant": "#004c6e",
+              "on-primary-container": "#7c839b",
+              "primary-container": "#131b2e",
+              "secondary-fixed": "#d5e3fd",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed": "#001e2f",
+              "tertiary-fixed": "#c9e6ff",
+              "surface-tint": "#565e74",
+              "inverse-primary": "#bec6e0",
+              "on-primary": "#ffffff",
+              "on-surface": "#191c1e",
+              "on-primary-fixed-variant": "#3f465c",
+              "on-surface-variant": "#45464d",
+              "primary": "#000000",
+              "on-tertiary-container": "#008cc7",
+              "tertiary": "#000000",
+              "on-primary-fixed": "#131b2e",
+              "secondary-fixed-dim": "#b9c7e0"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f7f9fb;
+      }
+      .font-headline { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen">
+<!-- TopAppBar - Tightened for Desktop -->
+<header class="w-full top-0 sticky z-40 no-border bg-surface-container-low border-b border-surface-container-highest dark:bg-slate-900">
+<div class="flex items-center justify-between px-6 h-14 w-full max-w-[1600px] mx-auto">
+<div class="flex items-center gap-4">
+<button class="hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors active:scale-95 duration-200 p-1.5 rounded-full">
+<span class="material-symbols-outlined text-[#0F172A] dark:text-slate-100 text-xl">arrow_back</span>
+</button>
+<h1 class="font-headline font-bold tracking-tight text-[#0F172A] dark:text-slate-100 text-lg">AI Suggestions</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center gap-6 mr-4">
+<a class="text-xs font-bold text-on-surface-variant hover:text-primary transition-colors uppercase tracking-wider" href="#">Dashboard</a>
+<a class="text-xs font-bold text-on-surface-variant hover:text-primary transition-colors uppercase tracking-wider" href="#">Tools</a>
+<a class="text-xs font-bold text-on-surface-variant hover:text-primary transition-colors uppercase tracking-wider" href="#">API</a>
+</div>
+<button class="hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors active:scale-95 duration-200 p-1.5 rounded-full">
+<span class="material-symbols-outlined text-[#0F172A] dark:text-slate-100 text-xl">tune</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-[1600px] mx-auto px-6 pt-4 pb-20">
+<!-- Editorial Header Section - Tightened spacing -->
+<section class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+<div class="max-w-3xl">
+<span class="text-on-tertiary-container font-headline font-bold text-[10px] tracking-[0.2em] uppercase mb-1 block">Curation Engine</span>
+<h2 class="font-headline font-extrabold text-3xl text-on-surface tracking-tight leading-tight">
+                    Discovery Map
+                </h2>
+<p class="text-on-surface-variant mt-1 text-sm leading-relaxed max-w-xl">
+                    AI-generated clusters based on current semantic trends and high-opportunity search gaps in your niche.
+                </p>
+</div>
+<div class="flex gap-2">
+<button class="bg-surface-container-high px-4 py-2 rounded-lg text-on-surface font-semibold text-xs flex items-center gap-2 hover:bg-surface-container-highest transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-sm">refresh</span>
+                    Regenerate
+                </button>
+</div>
+</section>
+<!-- Bento Grid Layout for Smart Categories - Increased Density -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Category: High Volume (Increased density and horizontal fill) -->
+<div class="md:col-span-9 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-lg">trending_up</span>
+</div>
+<h3 class="font-headline font-bold text-lg tracking-tight">High Volume Traffic</h3>
+<span class="ml-2 bg-secondary/10 text-secondary text-[10px] font-bold px-2 py-0.5 rounded-full tracking-wider uppercase">8 Suggestions</span>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+<!-- Keyword Card -->
+<div class="group bg-surface-container-lowest rounded-xl border border-outline-variant/20 hover:border-primary/20 hover:shadow-lg transition-all duration-300 cursor-pointer flex flex-col justify-between p-3.5 min-h-[140px]">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline font-bold text-base text-primary tracking-tight group-hover:text-on-tertiary-container transition-colors">sustainable energy solutions</h4>
+<div class="flex gap-1.5 mt-1.5">
+<span class="text-[9px] font-bold text-on-surface-variant bg-surface-container px-1.5 py-0.5 rounded uppercase tracking-tighter">Broad Match</span>
+</div>
+</div>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-on-tertiary-fixed-variant/10 transition-colors">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</button>
+</div>
+<div class="flex items-center justify-between mt-3">
+<div class="flex gap-3">
+<div class="flex flex-col">
+<span class="text-[9px] text-on-surface-variant uppercase font-medium">Vol</span>
+<span class="font-headline font-bold text-sm">45.2k</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[9px] text-on-surface-variant uppercase font-medium">KD</span>
+<span class="font-headline font-bold text-sm text-error">Hard</span>
+</div>
+</div>
+<div class="w-12 h-6"><svg class="w-full h-full" fill="none" viewbox="0 0 64 32" xmlns="http://www.w3.org/2000/svg"><path d="M2 28C6 26 10 18 14 20C18 22 22 10 26 12C30 14 34 4 38 6C42 8 46 16 50 14C54 12 58 2 62 4" stroke="#ba1a1a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div>
+</div>
+</div>
+<!-- Keyword Card 2 -->
+<div class="group bg-surface-container-lowest rounded-xl border border-outline-variant/20 hover:border-primary/20 hover:shadow-lg transition-all duration-300 cursor-pointer flex flex-col justify-between p-3.5 min-h-[140px]">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline font-bold text-base text-primary tracking-tight group-hover:text-on-tertiary-container transition-colors">ai productivity tools 2024</h4>
+<div class="flex gap-1.5 mt-1.5">
+<span class="text-[9px] font-bold text-on-surface-variant bg-surface-container px-1.5 py-0.5 rounded uppercase tracking-tighter">Trending</span>
+</div>
+</div>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-on-tertiary-fixed-variant/10 transition-colors">
+<span class="material-symbols-outlined text-lg">bookmark_add</span>
+</button>
+</div>
+<div class="flex items-center justify-between mt-3">
+<div class="flex gap-3">
+<div class="flex flex-col">
+<span class="text-[9px] text-on-surface-variant uppercase font-medium">Vol</span>
+<span class="font-headline font-bold text-sm">12.8k</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[9px] text-on-surface-variant uppercase font-medium">KD</span>
+<span class="font-headline font-bold text-sm text-on-tertiary-container">Easy</span>
+</div>
+</div>
+<div class="w-12 h-6"><svg class="w-full h-full" fill="none" viewbox="0 0 64 32" xmlns="http://www.w3.org/2000/svg"><path d="M2 26C6 24 10 22 14 18C18 14 22 16 26 10C30 4 34 8 38 4C42 2 46 6 50 4C54 2 58 6 62 2" stroke="#008cc7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div>
+</div>
+</div>
+<!-- Keyword Card 3 -->
+<div class="group bg-surface-container-lowest rounded-xl border border-outline-variant/20 hover:border-primary/20 hover:shadow-lg transition-all duration-300 cursor-pointer flex flex-col justify-between p-3.5 min-h-[140px]">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline font-bold text-base text-primary tracking-tight group-hover:text-on-tertiary-container transition-colors">modular home designs</h4>
+<div class="flex gap-1.5 mt-1.5">
+<span class="text-[9px] font-bold text-on-surface-variant bg-surface-container px-1.5 py-0.5 rounded uppercase tracking-tighter">Evergreen</span>
+</div>
+</div>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-on-tertiary-fixed-variant/10 transition-colors">
+<span class="material-symbols-outlined text-lg">bookmark_add</span>
+</button>
+</div>
+<div class="flex items-center justify-between mt-3">
+<div class="flex gap-3">
+<div class="flex flex-col">
+<span class="text-[9px] text-on-surface-variant uppercase font-medium">Vol</span>
+<span class="font-headline font-bold text-sm">19.5k</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[9px] text-on-surface-variant uppercase font-medium">KD</span>
+<span class="font-headline font-bold text-sm text-yellow-600">Med</span>
+</div>
+</div>
+<div class="w-12 h-6"><svg class="w-full h-full" fill="none" viewbox="0 0 64 32" xmlns="http://www.w3.org/2000/svg"><path d="M2 20C6 22 10 14 14 16C18 18 22 6 26 8C30 10 34 2 38 4" stroke="#eab308" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div>
+</div>
+</div>
+</div>
+<!-- Secondary Row of High Volume - List View for Density -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20">
+<div class="grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-surface-container">
+<div class="flex flex-col divide-y divide-surface-container">
+<div class="flex items-center justify-between p-3 hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant text-base">auto_awesome</span>
+<span class="font-medium text-sm text-on-surface">remote work infrastructure</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end">
+<span class="text-[8px] uppercase font-bold text-on-surface-variant">Volume</span>
+<span class="text-xs font-headline font-bold">8.4k</span>
+</div>
+<button class="p-1 group-hover:bg-primary/5 rounded">
+<span class="material-symbols-outlined text-on-surface-variant text-lg">add_circle</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between p-3 hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant text-base">auto_awesome</span>
+<span class="font-medium text-sm text-on-surface">digital health ecosystem</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end">
+<span class="text-[8px] uppercase font-bold text-on-surface-variant">Volume</span>
+<span class="text-xs font-headline font-bold">5.1k</span>
+</div>
+<button class="p-1 group-hover:bg-primary/5 rounded">
+<span class="material-symbols-outlined text-on-surface-variant text-lg">add_circle</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col divide-y divide-surface-container">
+<div class="flex items-center justify-between p-3 hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant text-base">auto_awesome</span>
+<span class="font-medium text-sm text-on-surface">cybersecurity automation</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end">
+<span class="text-[8px] uppercase font-bold text-on-surface-variant">Volume</span>
+<span class="text-xs font-headline font-bold">11.2k</span>
+</div>
+<button class="p-1 group-hover:bg-primary/5 rounded">
+<span class="material-symbols-outlined text-on-surface-variant text-lg">add_circle</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between p-3 hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant text-base">auto_awesome</span>
+<span class="font-medium text-sm text-on-surface">edge computing nodes</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end">
+<span class="text-[8px] uppercase font-bold text-on-surface-variant">Volume</span>
+<span class="text-xs font-headline font-bold">3.9k</span>
+</div>
+<button class="p-1 group-hover:bg-primary/5 rounded">
+<span class="material-symbols-outlined text-on-surface-variant text-lg">add_circle</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Category: Niche Gems (Sidebar Style - Proportional for Desktop) -->
+<div class="md:col-span-3 flex flex-col gap-4">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-lg">diamond</span>
+</div>
+<h3 class="font-headline font-bold text-lg tracking-tight">Niche Gems</h3>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Niche Card -->
+<div class="bg-primary-container p-4 rounded-xl text-white relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 w-16 h-16 bg-tertiary-fixed/10 rounded-full blur-xl group-hover:scale-150 transition-transform duration-500"></div>
+<h4 class="font-headline font-bold text-base relative z-10 leading-tight">artisan coffee robotics</h4>
+<div class="flex justify-between items-center mt-4 relative z-10">
+<div>
+<span class="text-[8px] uppercase font-bold text-on-primary-container block">Difficulty</span>
+<span class="text-tertiary-fixed-dim font-headline font-bold text-xs uppercase tracking-wider">Ultra-Low</span>
+</div>
+<button class="bg-white/10 p-1.5 rounded-lg backdrop-blur-md hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-white text-base">add</span>
+</button>
+</div>
+</div>
+<!-- Niche Card 2 -->
+<div class="bg-surface-container-low p-4 rounded-xl border border-outline-variant/10 hover:border-outline-variant/30 transition-all cursor-pointer">
+<h4 class="font-headline font-bold text-base text-on-surface leading-tight">zero-waste pet packaging</h4>
+<p class="text-on-surface-variant text-[10px] mt-0.5 mb-3">Hyper-specific intent cluster</p>
+<div class="flex gap-2">
+<div class="bg-surface-container-lowest px-2 py-1 rounded-md flex-1 text-center">
+<span class="text-[8px] text-on-surface-variant uppercase block font-bold">CPC</span>
+<span class="font-bold text-xs">$4.20</span>
+</div>
+<div class="bg-surface-container-lowest px-2 py-1 rounded-md flex-1 text-center">
+<span class="text-[8px] text-on-surface-variant uppercase block font-bold">KD</span>
+<span class="font-bold text-xs">12%</span>
+</div>
+</div>
+</div>
+<!-- Niche Card 3 -->
+<div class="bg-surface-container-low p-4 rounded-xl border border-outline-variant/10 hover:border-outline-variant/30 transition-all cursor-pointer">
+<h4 class="font-headline font-bold text-base text-on-surface leading-tight">vintage analog synth repair</h4>
+<div class="flex items-center gap-2 mt-2 text-on-tertiary-container">
+<span class="material-symbols-outlined text-xs">bolt</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Opportunity Spike</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Category: Low Competition (Wide Row - High Density) -->
+<div class="md:col-span-12 mt-2">
+<div class="flex items-center gap-2 mb-3">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-lg">low_priority</span>
+</div>
+<h3 class="font-headline font-bold text-lg tracking-tight">Low Competition Entries</h3>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8 gap-3">
+<!-- Chip Style Cards -->
+<div class="bg-surface-container-lowest p-3 rounded-xl border border-outline-variant/10 hover:shadow-md hover:border-primary/20 transition-all cursor-pointer group">
+<span class="text-xs font-bold text-on-surface block truncate">bio-plastic furniture</span>
+<div class="flex justify-between items-center mt-2">
+<span class="text-[9px] font-bold text-on-tertiary-container bg-on-tertiary-container/5 px-1.5 py-0.5 rounded">KD 18</span>
+<span class="material-symbols-outlined text-base text-on-surface-variant group-hover:text-primary transition-colors">add</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl border border-outline-variant/10 hover:shadow-md hover:border-primary/20 transition-all cursor-pointer group">
+<span class="text-xs font-bold text-on-surface block truncate">urban beehive tech</span>
+<div class="flex justify-between items-center mt-2">
+<span class="text-[9px] font-bold text-on-tertiary-container bg-on-tertiary-container/5 px-1.5 py-0.5 rounded">KD 22</span>
+<span class="material-symbols-outlined text-base text-on-surface-variant group-hover:text-primary transition-colors">add</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl border border-outline-variant/10 hover:shadow-md hover:border-primary/20 transition-all cursor-pointer group">
+<span class="text-xs font-bold text-on-surface block truncate">solar backpack reviews</span>
+<div class="flex justify-between items-center mt-2">
+<span class="text-[9px] font-bold text-on-tertiary-container bg-on-tertiary-container/5 px-1.5 py-0.5 rounded">KD 15</span>
+<span class="material-symbols-outlined text-base text-on-surface-variant group-hover:text-primary transition-colors">add</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl border border-outline-variant/10 hover:shadow-md hover:border-primary/20 transition-all cursor-pointer group">
+<span class="text-xs font-bold text-on-surface block truncate">home vertical gardens</span>
+<div class="flex justify-between items-center mt-2">
+<span class="text-[9px] font-bold text-on-tertiary-container bg-on-tertiary-container/5 px-1.5 py-0.5 rounded">KD 14</span>
+<span class="material-symbols-outlined text-base text-on-surface-variant group-hover:text-primary transition-colors">add</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl border border-outline-variant/10 hover:shadow-md hover:border-primary/20 transition-all cursor-pointer group">
+<span class="text-xs font-bold text-on-surface block truncate">modular keyboard kits</span>
+<div class="flex justify-between items-center mt-2">
+<span class="text-[9px] font-bold text-on-tertiary-container bg-on-tertiary-container/5 px-1.5 py-0.5 rounded">KD 28</span>
+<span class="material-symbols-outlined text-base text-on-surface-variant group-hover:text-primary transition-colors">add</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl border border-outline-variant/10 hover:shadow-md hover:border-primary/20 transition-all cursor-pointer group">
+<span class="text-xs font-bold text-on-surface block truncate">smart yoga wear</span>
+<div class="flex justify-between items-center mt-2">
+<span class="text-[9px] font-bold text-on-tertiary-container bg-on-tertiary-container/5 px-1.5 py-0.5 rounded">KD 19</span>
+<span class="material-symbols-outlined text-base text-on-surface-variant group-hover:text-primary transition-colors">add</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl border border-outline-variant/10 hover:shadow-md hover:border-primary/20 transition-all cursor-pointer group">
+<span class="text-xs font-bold text-on-surface block truncate">recycled plastic art</span>
+<div class="flex justify-between items-center mt-2">
+<span class="text-[9px] font-bold text-on-tertiary-container bg-on-tertiary-container/5 px-1.5 py-0.5 rounded">KD 11</span>
+<span class="material-symbols-outlined text-base text-on-surface-variant group-hover:text-primary transition-colors">add</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl border border-outline-variant/10 hover:shadow-md hover:border-primary/20 transition-all cursor-pointer group">
+<span class="text-xs font-bold text-on-surface block truncate">indoor air purifiers</span>
+<div class="flex justify-between items-center mt-2">
+<span class="text-[9px] font-bold text-on-tertiary-container bg-on-tertiary-container/5 px-1.5 py-0.5 rounded">KD 23</span>
+<span class="material-symbols-outlined text-base text-on-surface-variant group-hover:text-primary transition-colors">add</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Bottom Toolbar (Replaces Full Bottom Nav for Desktop focus) -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-full max-w-2xl px-6 z-30">
+<div class="bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl p-3 rounded-2xl shadow-2xl flex items-center justify-between border border-outline-variant/30">
+<div class="flex items-center gap-4 border-r border-outline-variant/30 pr-4">
+<div class="bg-on-tertiary-container text-white w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm">
+                        14
+                    </div>
+<span class="text-xs font-bold uppercase tracking-wide text-on-surface">Selected</span>
+</div>
+<div class="flex items-center gap-3 pl-4">
+<button class="text-on-surface-variant hover:text-primary p-2 transition-colors">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+<button class="bg-surface-container-high text-on-surface px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-2 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-base">content_copy</span>
+                        Copy
+                    </button>
+<button class="bg-primary text-white px-6 py-2 rounded-xl text-xs font-bold flex items-center gap-2 shadow-lg hover:shadow-primary/20 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-base">ios_share</span>
+                        Export List
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Sidebar Navigation for Desktop -->
+<nav class="hidden xl:flex fixed left-0 top-14 bottom-0 w-16 flex-col items-center py-6 gap-8 bg-surface-container-lowest border-r border-outline-variant/10 z-40">
+<a class="p-2 rounded-xl text-on-tertiary-container bg-on-tertiary-container/10 transition-colors" href="#" title="AI Suggestions">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">psychology</span>
+</a>
+<a class="p-2 rounded-xl text-on-surface-variant hover:bg-surface-container transition-colors" href="#" title="Research">
+<span class="material-symbols-outlined">search</span>
+</a>
+<a class="p-2 rounded-xl text-on-surface-variant hover:bg-surface-container transition-colors" href="#" title="History">
+<span class="material-symbols-outlined">history</span>
+</a>
+<div class="mt-auto flex flex-col gap-6">
+<a class="p-2 rounded-xl text-on-surface-variant hover:bg-surface-container transition-colors" href="#" title="Settings">
+<span class="material-symbols-outlined">settings</span>
+</a>
+<a class="p-2 rounded-xl text-on-surface-variant hover:bg-surface-container transition-colors" href="#" title="Profile">
+<span class="material-symbols-outlined">person</span>
+</a>
+</div>
+</nav>
+<!-- Mobile Navigation (hidden on desktop) -->
+<nav class="xl:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-4 pt-2 z-50 bg-surface-container-lowest/80 backdrop-blur-xl border-t border-outline-variant/10">
+<a class="flex flex-col items-center justify-center text-slate-500 px-3 py-1" href="#">
+<span class="material-symbols-outlined text-xl">search</span>
+<span class="text-[9px] font-bold uppercase mt-0.5">Research</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-tertiary-container bg-on-tertiary-container/5 rounded-xl px-4 py-1" href="#">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">psychology</span>
+<span class="text-[9px] font-bold uppercase mt-0.5">AI Engine</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 px-3 py-1" href="#">
+<span class="material-symbols-outlined text-xl">history</span>
+<span class="text-[9px] font-bold uppercase mt-0.5">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 px-3 py-1" href="#">
+<span class="material-symbols-outlined text-xl">person</span>
+<span class="text-[9px] font-bold uppercase mt-0.5">Profile</span>
+</a>
+</nav>
+</body></html>

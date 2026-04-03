@@ -1,0 +1,265 @@
+---
+---
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8" />
+<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+<title>Keyword Architect - Dashboard</title>
+<script src="/assets/03ba5d9f9e95fc3599acebcbe7e5fb9a.js" is:inline="" />
+<link href="/assets/e419d7bac43356de6688126b4da25d9b.css" rel="stylesheet" />
+<link href="/assets/a39f5c6fcbb87b419667ec984d2e579a.css" rel="stylesheet" />
+<link href="/assets/a39f5c6fcbb87b419667ec984d2e579a.css" rel="stylesheet" />
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface-variant": "#45464d",
+              "tertiary": "#000000",
+              "tertiary-fixed": "#c9e6ff",
+              "tertiary-fixed-dim": "#89ceff",
+              "secondary-container": "#d5e3fd",
+              "primary-fixed-dim": "#bec6e0",
+              "on-tertiary": "#ffffff",
+              "secondary": "#515f74",
+              "on-tertiary-fixed": "#001e2f",
+              "primary-container": "#131b2e",
+              "surface-tint": "#565e74",
+              "surface-variant": "#e0e3e5",
+              "surface-bright": "#f7f9fb",
+              "error-container": "#ffdad6",
+              "on-error": "#ffffff",
+              "tertiary-container": "#001e2f",
+              "inverse-primary": "#bec6e0",
+              "on-primary-fixed": "#131b2e",
+              "inverse-surface": "#2d3133",
+              "on-surface": "#191c1e",
+              "outline-variant": "#c6c6cd",
+              "surface-container-low": "#f2f4f6",
+              "secondary-fixed": "#d5e3fd",
+              "outline": "#76777d",
+              "surface": "#f7f9fb",
+              "surface-dim": "#d8dadc",
+              "primary-fixed": "#dae2fd",
+              "background": "#f7f9fb",
+              "surface-container-lowest": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-secondary": "#ffffff",
+              "on-tertiary-container": "#008cc7",
+              "on-tertiary-fixed-variant": "#004c6e",
+              "on-secondary-container": "#57657b",
+              "inverse-on-surface": "#eff1f3",
+              "on-secondary-fixed": "#0d1c2f",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed-variant": "#3a485c",
+              "error": "#ba1a1a",
+              "secondary-fixed-dim": "#b9c7e0",
+              "on-primary-container": "#7c839b",
+              "surface-container-highest": "#e0e3e5",
+              "on-primary-fixed-variant": "#3f465c",
+              "primary": "#000000",
+              "surface-container-high": "#e6e8ea",
+              "on-background": "#191c1e",
+              "surface-container": "#eceef0"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, h3 {
+            font-family: 'Manrope', sans-serif;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface pb-24">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-[#f2f4f6] dark:bg-slate-800 flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400 active:scale-95 duration-200 transition-colors hover:bg-slate-200/50 dark:hover:bg-slate-700/50 p-1 rounded-lg cursor-pointer" data-icon="arrow_back">arrow_back</span>
+<h1 class="font-['Manrope'] font-bold tracking-tight text-xl text-[#0f172a] dark:text-slate-100">Keyword Architect</h1>
+</div>
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400 active:scale-95 duration-200 transition-colors hover:bg-slate-200/50 dark:hover:bg-slate-700/50 p-1 rounded-lg cursor-pointer" data-icon="history">history</span>
+</header>
+<main class="max-w-md mx-auto">
+<!-- Seed Keyword Hero -->
+<section class="px-6 pt-8 pb-6">
+<div class="flex flex-col gap-1">
+<span class="text-on-surface-variant font-label text-[11px] font-medium tracking-[0.1em] uppercase">Target Keyword</span>
+<div class="flex items-center justify-between">
+<h2 class="text-3xl font-extrabold text-on-surface tracking-tighter">"productivity timer"</h2>
+<span class="material-symbols-outlined text-on-tertiary-container" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+</section>
+<!-- Difficulty Gauge Section -->
+<section class="px-6 mb-8">
+<div class="bg-surface-container-lowest rounded-xl p-8 flex flex-col items-center justify-center relative shadow-[0_-4px_40px_rgba(25,28,30,0.04)]">
+<!-- Visual Gauge (SVG) -->
+<div class="relative w-48 h-48 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-surface-container-high" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-width="12" />
+<circle class="text-on-tertiary-container" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-dasharray="552.92" stroke-dashoffset="176.93" stroke-linecap="round" stroke-width="12" />
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-4xl font-headline font-extrabold tracking-tighter text-on-surface">68<span class="text-lg text-on-surface-variant font-normal">/100</span></span>
+<span class="bg-error-container text-on-error-container px-3 py-0.5 rounded-full text-[11px] font-bold mt-2 uppercase tracking-widest">Hard</span>
+</div>
+</div>
+<div class="mt-6 text-center">
+<p class="text-sm text-on-surface-variant leading-relaxed px-4">This keyword is highly competitive. Focus on long-tail variations to gain initial traction.</p>
+</div>
+</div>
+</section>
+<!-- AI Suggested Keywords (Horizontal Scroll) -->
+<section class="mb-8">
+<div class="px-6 flex items-center justify-between mb-4">
+<h3 class="text-lg font-headline font-bold text-on-surface">AI Suggestions</h3>
+<span class="text-on-tertiary-container font-label text-sm font-semibold">View All</span>
+</div>
+<div class="flex overflow-x-auto gap-3 px-6 no-scrollbar">
+<!-- Suggestion Card -->
+<div class="flex-shrink-0 bg-surface-container-low p-4 rounded-xl min-w-[160px] border-b-2 border-transparent hover:border-on-tertiary-container transition-all">
+<span class="block text-on-surface font-semibold text-sm mb-1 tracking-tight">Focus Timer</span>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold text-on-tertiary-container uppercase tracking-tighter">Easy</span>
+<span class="text-[10px] text-on-surface-variant">12k/mo</span>
+</div>
+</div>
+<div class="flex-shrink-0 bg-surface-container-low p-4 rounded-xl min-w-[160px]">
+<span class="block text-on-surface font-semibold text-sm mb-1 tracking-tight">ADHD Planner</span>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold text-on-tertiary-container uppercase tracking-tighter">Medium</span>
+<span class="text-[10px] text-on-surface-variant">45k/mo</span>
+</div>
+</div>
+<div class="flex-shrink-0 bg-surface-container-low p-4 rounded-xl min-w-[160px]">
+<span class="block text-on-surface font-semibold text-sm mb-1 tracking-tight">Deep Work App</span>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold text-on-tertiary-container uppercase tracking-tighter">Easy</span>
+<span class="text-[10px] text-on-surface-variant">8k/mo</span>
+</div>
+</div>
+<div class="flex-shrink-0 bg-surface-container-low p-4 rounded-xl min-w-[160px]">
+<span class="block text-on-surface font-semibold text-sm mb-1 tracking-tight">Tomato Timer</span>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold text-on-tertiary-container uppercase tracking-tighter">Hard</span>
+<span class="text-[10px] text-on-surface-variant">120k/mo</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Competitor Sections -->
+<div class="px-6 flex flex-col gap-10">
+<!-- App Store -->
+<section>
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="apple">ios</span>
+<h3 class="text-lg font-headline font-bold text-on-surface">App Store Competitors</h3>
+</div>
+<div class="flex flex-col gap-3">
+<!-- App Card -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-center gap-4 shadow-[0_4px_20px_rgba(0,0,0,0.02)]">
+<img class="w-14 h-14 rounded-[1.2rem] object-cover" data-alt="minimalist app icon with a stylized clock face on a soft gradient background" src="/assets/cf000337dc3ec42b029103c2d213c22d.png" />
+<div class="flex-1">
+<h4 class="text-sm font-bold text-on-surface tracking-tight">Focus Keeper</h4>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-on-tertiary-container" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-semibold text-on-surface">4.8</span>
+<span class="text-[10px] text-on-surface-variant ml-1">(120k reviews)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-center gap-4 shadow-[0_4px_20px_rgba(0,0,0,0.02)]">
+<img class="w-14 h-14 rounded-[1.2rem] object-cover" data-alt="clean app icon showing a stylized green sprout in a white circle representing growth and productivity" src="/assets/4fcc9f72a6a363d7c44c7a325dfdda24.png" />
+<div class="flex-1">
+<h4 class="text-sm font-bold text-on-surface tracking-tight">Forest: Focus</h4>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-on-tertiary-container" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-semibold text-on-surface">4.9</span>
+<span class="text-[10px] text-on-surface-variant ml-1">(250k reviews)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Google Play -->
+<section>
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="play_arrow">play_arrow</span>
+<h3 class="text-lg font-headline font-bold text-on-surface">Google Play Competitors</h3>
+</div>
+<div class="flex flex-col gap-3">
+<!-- App Card -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-center gap-4 shadow-[0_4px_20px_rgba(0,0,0,0.02)]">
+<img class="w-14 h-14 rounded-[1.2rem] object-cover" data-alt="vibrant abstract icon with geometric shapes in blue and purple tones for a software application" src="/assets/b1701ca579bc7a044cf1608597e48042.png" />
+<div class="flex-1">
+<h4 class="text-sm font-bold text-on-surface tracking-tight">Tide: Meditation</h4>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-on-tertiary-container" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-semibold text-on-surface">4.7</span>
+<span class="text-[10px] text-on-surface-variant ml-1">(80k reviews)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-center gap-4 shadow-[0_4px_20px_rgba(0,0,0,0.02)]">
+<img class="w-14 h-14 rounded-[1.2rem] object-cover" data-alt="minimalist clock design in white on a deep navy blue background for a productivity app icon" src="/assets/61e39baa723d0e5eea8bd63e7a67414a.png" />
+<div class="flex-1">
+<h4 class="text-sm font-bold text-on-surface tracking-tight">Focus To-Do</h4>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px] text-on-tertiary-container" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-semibold text-on-surface">4.6</span>
+<span class="text-[10px] text-on-surface-variant ml-1">(50k reviews)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl border-t border-slate-200/15 dark:border-slate-800/15 shadow-[0_-4px_40px_rgba(25,28,30,0.04)] z-50">
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-4 py-1.5 transition-colors hover:text-[#008cc7] dark:hover:text-[#c9e6ff] active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-['Inter'] text-[11px] font-medium tracking-wide">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#f2f4f6] dark:bg-slate-800 text-[#0f172a] dark:text-white rounded-xl px-4 py-1.5 transition-colors hover:text-[#008cc7] dark:hover:text-[#c9e6ff] active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Inter'] text-[11px] font-medium tracking-wide">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-4 py-1.5 transition-colors hover:text-[#008cc7] dark:hover:text-[#c9e6ff] active:translate-y-0.5 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="font-['Inter'] text-[11px] font-medium tracking-wide">Saved</span>
+</a>
+</nav>
+</body></html>
